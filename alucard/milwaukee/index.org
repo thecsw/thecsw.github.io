@@ -1,5 +1,5 @@
 #+html_head: <link rel="stylesheet" type="text/css" href="milwaukee.css">
-#+options: preview-generate:nil preview-width:750 preview-height:1000
+#+options: preview-generate:nil preview-width:1333 preview-height:1000 preview:preview.jpg
 #+date: 360; 12026 H.E. 1359 PST
 * Milwaukee River
 
