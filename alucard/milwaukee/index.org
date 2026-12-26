@@ -1,5 +1,9 @@
 #+html_head: <link rel="stylesheet" type="text/css" href="milwaukee.css">
+#+options: preview-generate:nil preview-width:750 preview-height:1000
+#+date: 360; 12026 H.E. 1359 PST
 * Milwaukee River
+
+NOTE: All of these pictures are dated May 10th, 12,025 [[https://sandyuraz.com/blogs/year_12019/][H.E.]]
 
 On this little stroll across the Milwaukee River have I realized it might be one
 of the best ways to experience the cityscape; seeing it all from the angles that
@@ -36,15 +40,29 @@ completely, since, if they want to make chairs, are we going to buy chairs from
 *the* chair company, or ``Jeff's Chairs?''
 
 #+begin_gallery
-- [[2025-05-10 milwaukee 4.webp][Milwaukee Cold Storage view from the river]] :flex 80 :no-zoom
+- [[2025-05-10 milwaukee 4.webp][Milwaukee Cold Storage view from the river]] :flex 85 :no-zoom
 #+end_gallery
 
 Typing this out on the plan with my trusty emacs and recalling the day, all I
 could see is the blinding sun, which I wouldn't call that good of a friend of
 mine that day, since it felt as if it emitted no warmth; as I sat
 motionless---that's on me---and freezing every bit of my body that could feel
-such a sensation. But man, it was beautiful. I grew up in lands that don't have
+such a sensation. But man, was it beautiful. I grew up in lands that don't have
 many bodies of water, so this experience of traversing the city and seeing its
 inner workings: the drainage systems, buildings I'd never see from my own two
 feet, and many unreachable spots with writings and graffiti that I have no clue
-how someone would get to them in the first place, this experience felt special.
+how someone would get to them in the first place---it was special.
+
+#+begin_gallery
+- [[2025-05-10 milwaukee 5.webp][You can only feel the size of it in person]] :flex 50 :no-zoom
+- [[2025-05-10 milwaukee 6.webp][The sky was so clear]] :flex 50 :no-zoom :v-flex 50
+- [[2025-05-10 milwaukee 7.webp][And here is a zoomed in shot]] :no-zoom :flex 50 :v-flex 95
+#+end_gallery
+
+Until next time, Milwaukee.
+
+#+begin_gallery
+- [[2025-05-10 milwaukee 9.webp][and this one too]] :flex 50 :no-zoom :v-flex 50
+- [[2025-05-10 milwaukee 10.webp][the barrels are so fun, haven't made it here yet]] :no-zoom :v-flex 95
+- [[2025-05-10 milwaukee 8.webp][I just like this shot]] :flex 45 :no-zoom :flex-break
+#+end_gallery
